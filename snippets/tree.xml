@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <project name="felipeskyy/android_device_motorola_guamp"
+             path="device/motorola/guamp"
+             revision="lineage-22.2"
+             remote="github" />
+
+    <project name="felipeskyy/proprietary_vendor_motorola_guamp"
+             path="vendor/motorola/guamp"
+             revision="lineage-22.2"
+             remote="github" />
+</manifest>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <project name="felipeskyy/android_hardware_motorola"
+             path="hardware/motorola"
+             revision="lineage-23.0"
+             remote="github" />
+
+    <project name="LineageOS/android_kernel_motorola_sm6225"
+             path="kernel/motorola/sm6225"
+             revision="lineage-23.0"
+             remote="github" />
+</manifest>
