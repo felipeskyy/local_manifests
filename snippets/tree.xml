@@ -2,7 +2,7 @@
 <manifest>
     <project name="felipeskyy/android_device_motorola_guamp"
              path="device/motorola/guamp"
-             revision="lineage-22.2"
+             revision="lineage-23.0"
              remote="github" />
 
     <project name="felipeskyy/proprietary_vendor_motorola_guamp"

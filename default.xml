@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <include name="snippets/tree.xml" />
-    <include name="snippets/hardware.xml" />
+    <include name="local_manifests/snippets/tree.xml" />
+    <include name="local_manifests/snippets/hardware.xml" />
 </manifest>
