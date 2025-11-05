@@ -7,6 +7,6 @@
 
     <project name="felipeskyy/proprietary_vendor_motorola_guamp"
              path="vendor/motorola/guamp"
-             revision="lineage-22.2"
+             revision="lineage-23.0"
              remote="github" />
 </manifest>
