@@ -2,4 +2,5 @@
 <manifest>
     <include name="local_manifests/snippets/tree.xml" />
     <include name="local_manifests/snippets/hardware.xml" />
+    <include name="local_manifests/snippets/extras.xml" />
 </manifest>

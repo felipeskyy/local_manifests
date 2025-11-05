@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <project name="Deivid21/proprietary_vendor_motorola_MotCamera2" path="vendor/motorola/MotCamera2" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_MotCamera-common" path="vendor/motorola/MotCamera-common" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_ARselfie" path="vendor/motorola/ARselfie" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_MotoPhotoEditor" path="vendor/motorola/MotoPhotoEditor" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_MotoSignatureApp" path="vendor/motorola/MotoSignatureApp" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_MotorolaSettingsProvider" path="vendor/motorola/MotorolaSettingsProvider" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_MotCamera2AI" path="vendor/motorola/MotCamera2AI" revision="android-15" remote="gitlab" />
+    <project name="Deivid21/proprietary_vendor_motorola_MotCameraAI-common" path="vendor/motorola/MotCameraAI-common" revision="android-15" remote="gitlab" />
+</manifest>
