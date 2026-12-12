@@ -7,6 +7,6 @@
 
     <project name="felipeskyy/kernel_motorola_sm6225"
              path="kernel/motorola/sm6225"
-             revision="lineage-23.1"
+             revision="lineage-24.0"
              remote="github" />
 </manifest>

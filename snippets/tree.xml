@@ -2,11 +2,11 @@
 <manifest>
     <project name="felipeskyy/device_motorola_guamp"
              path="device/motorola/guamp"
-             revision="lineage-23.1"
+             revision="lineage-24.0"
              remote="github" />
 
     <project name="felipeskyy/vendor_motorola_guamp"
              path="vendor/motorola/guamp"
-             revision="lineage-23.1"
+             revision="lineage-24.0"
              remote="github" />
 </manifest>
